@@ -1,11 +1,11 @@
 {
-  "snapshot_date": "2026-12-02",
-  "laws": 32480,
-  "listed": 32409,
-  "with_content": 27656,
+  "snapshot_date": "2026-12-03",
+  "laws": 32497,
+  "listed": 32413,
+  "with_content": 27673,
   "unreadable": 4795,
   "by_source": {
-    "flk": 31664,
+    "flk": 31681,
     "mee": 72,
     "mem": 76,
     "mohurd": 88,
@@ -14,326 +14,6 @@
     "samr": 253
   },
   "recent_changes": [
-    {
-      "law_id": "ff808181a1440bbc01a1cee34ec10278",
-      "title": "江西省无障碍环境建设条例",
-      "change_type": "status",
-      "old_value": "尚未生效",
-      "new_value": "有效",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "ff808181a144173201a186e86e727b57",
-      "title": "江西省行政执法监督条例",
-      "change_type": "status",
-      "old_value": "尚未生效",
-      "new_value": "有效",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "ff808181a144173201a15dada51c0e54",
-      "title": "重庆市艾滋病防治条例",
-      "change_type": "status",
-      "old_value": "尚未生效",
-      "new_value": "有效",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "ff808181a144173201a158de86b165f3",
-      "title": "新疆维吾尔自治区坎儿井保护条例",
-      "change_type": "status",
-      "old_value": "尚未生效",
-      "new_value": "有效",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "ff808181a144173201a158eade396653",
-      "title": "新疆维吾尔自治区家庭教育促进条例",
-      "change_type": "status",
-      "old_value": "尚未生效",
-      "new_value": "有效",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "ff8081819ff54a6401a0e6c0c9083735",
-      "title": "中华人民共和国审计法实施条例",
-      "change_type": "status",
-      "old_value": "尚未生效",
-      "new_value": "有效",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "ff808181a1440bbc01a1c9cabf5e6658",
-      "title": "江西阳际峰国家级自然保护区条例",
-      "change_type": "status",
-      "old_value": "尚未生效",
-      "new_value": "有效",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "ff808181a1440cda01a1b00d41c57791",
-      "title": "赣州市养犬管理条例",
-      "change_type": "status",
-      "old_value": "尚未生效",
-      "new_value": "有效",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "ff8081819ff54ab801a056fcfbda3804",
-      "title": "北京市实施《中华人民共和国村民委员会组织法》办法",
-      "change_type": "status",
-      "old_value": "尚未生效",
-      "new_value": "有效",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "ff8081819ff541ea01a0570acb60460f",
-      "title": "北京市实施《中华人民共和国城市居民委员会组织法》办法",
-      "change_type": "status",
-      "old_value": "尚未生效",
-      "new_value": "有效",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "ff8081819f691a91019f937ec5856b9c",
-      "title": "深圳经济特区见义勇为条例",
-      "change_type": "status",
-      "old_value": "尚未生效",
-      "new_value": "有效",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "225a314ddbda48db8a0b5f7f9cd39bb5",
-      "title": "国务院关于修改和废止部分行政法规的决定",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "ff8081819b697220019b87eaa0b97439",
-      "title": "张家界市溶洞天坑污染防治规定",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "ff80818198a7ecd40198eabbed78615a",
-      "title": "吉林省档案条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已废止",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "ff8081818c24e05b018cfcf3b9c92965",
-      "title": "张家界市生活垃圾分类管理规定",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "ff8081817e008eb5017e339d4b290888",
-      "title": "湘潭市韶山灌区工程管护条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "ff8081817e008eb5017e33aad17c08f9",
-      "title": "湘潭市城市市容和环境卫生管理条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "ff80818191d6169401920ad75fac0d07",
-      "title": "江西省行政执法监督条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "ff8081817b149f83017b2dbef6232964",
-      "title": "湘潭市文明行为促进条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "ff8081819f691a91019f6e25b5c21ce3",
-      "title": "北京市实施《中华人民共和国城市居民委员会组织法》办法",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "ff8081819f691a4a019f6e2740271873",
-      "title": "北京市村民委员会选举办法",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已废止",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "ff8080816fbc57c10170a95ae6ef4723",
-      "title": "深圳经济特区奖励和保护见义勇为人员条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已废止",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "ff8080816eb1afb8016ebf631b9f4e92",
-      "title": "无锡市水资源节约利用条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "2c90e5b9681cdbbd01684ffde99f0c12",
-      "title": "吉林省档案条例",
-      "change_type": "status",
-      "old_value": "已修改",
-      "new_value": "已废止",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "ff8080816eb1afb8016ebfb07b59578a",
-      "title": "苏州市阳澄湖水源水质保护条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "4028abcc612777930161282ae84a6dd9",
-      "title": "张家界市扬尘污染防治条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "4028abcc612777930161286018ec1f3a",
-      "title": "北京市村民委员会选举办法",
-      "change_type": "status",
-      "old_value": "已修改",
-      "new_value": "已废止",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "4028abcc612777930161286011321f35",
-      "title": "北京市实施《中华人民共和国村民委员会组织法》的若干规定",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已废止",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "4028abcc6127779301612868a7d7274d",
-      "title": "湖北省无线电管理条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "4028abcc61277793016127d3d7971303",
-      "title": "巴马瑶族自治县巴马香猪产业保护条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已废止",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "ff8080816f3cbb3c016f40d64b350674",
-      "title": "中华人民共和国审计法实施条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "2c90e5ba6a291d8f016d71796aa36229",
-      "title": "新疆维吾尔自治区坎儿井保护条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "4028abcc61277793016127e6c2d225e6",
-      "title": "汕头市城市市容环境卫生管理条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "4028abcc612777930161285f14821e46",
-      "title": "重庆市预防控制性病艾滋病条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已废止",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "ff8080816f3cbb3c016f40f14a340cf5",
-      "title": "事业单位登记管理暂行条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已废止",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "4028abcc612777930161284dfffd0cb6",
-      "title": "吉林省档案条例",
-      "change_type": "status",
-      "old_value": "已修改",
-      "new_value": "已废止",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "4028abcc612777930161281a72245b6b",
-      "title": "深圳经济特区奖励和保护见义勇为人员条例",
-      "change_type": "status",
-      "old_value": "已修改",
-      "new_value": "已废止",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "4028abcc612777930161284cd60c0b9a",
-      "title": "吉林省实施《中华人民共和国红十字会法》办法",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已废止",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "4028abcc61277793016127e8a3b327e8",
-      "title": "银川市城市绿化管理条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-01"
-    },
-    {
-      "law_id": "0bf45d4df087423dbd2489391422664e",
-      "title": "国务院关于修改和废止部分行政法规的决定",
-      "change_type": "removed",
-      "old_value": "",
-      "new_value": "",
-      "detected_on": "2026-12-01"
-    },
     {
       "law_id": "af8447efc4264cb1827d92995b719e4a",
       "title": "常德市人民代表大会常务委员会关于修改《常德市城市河湖环境保护条例》等地方性法规的决定",
@@ -413,6 +93,326 @@
       "old_value": "有效",
       "new_value": "",
       "detected_on": "2026-12-02"
+    },
+    {
+      "law_id": "ff808181a1cf065401a21add9ed734c2",
+      "title": "广西壮族自治区城市居民委员会选举办法",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "尚未生效",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "ff808181a1cf04ce01a215bc00a9260e",
+      "title": "丽水市烟花爆竹经营燃放管理规定",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "ff808181a1cf04ce01a215bbbccc260a",
+      "title": "丽水市城市养犬管理规定",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "ff808181a1cf000801a215bc218056a0",
+      "title": "丽水市扬尘污染防治规定",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "ff808181a1cf04ce01a215bb942b2609",
+      "title": "丽水市城市市容和环境卫生管理条例",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "ff808181a1cf065401a215bc43292090",
+      "title": "丽水市饮用水水源保护条例",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "ff808181a1cf04ce01a215bbd815260b",
+      "title": "丽水市南明湖保护管理条例",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "c67e5a68b10e49469bb91ba2957d43f2",
+      "title": "丽水市人民代表大会常务委员会关于修改《丽水市城市市容和环境卫生管理条例》等六件地方性法规的决定",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "ff808181a1cf04ce01a215a24d82245a",
+      "title": "金华市火腿产业发展促进条例",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "ff808181a1cf065401a1f7e1215c2e5a",
+      "title": "杭州市市政设施管理条例",
+      "change_type": "restored",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "ff808181a144173201a15395eb373a38",
+      "title": "泸州市红色资源保护传承条例",
+      "change_type": "status",
+      "old_value": "尚未生效",
+      "new_value": "有效",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "8340e1290dc048f08aab634237a0e394",
+      "title": "浙江省人民代表大会常务委员会关于废止《浙江省住房公积金条例》的决定",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "ff808181a1cf04ce01a2108b91ae0a07",
+      "title": "揭阳市文明行为促进条例",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "ff808181a1cf065401a21087c8b604ef",
+      "title": "揭阳市生活垃圾管理条例",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "03a11213600a48c698164360560fc41f",
+      "title": "揭阳市人民代表大会常务委员会关于修改 《揭阳市生活垃圾管理条例》的决定",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "ff808181a1cf04ce01a210776fbb089c",
+      "title": "江门市气象灾害防御条例",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "ff8081819b697220019b91fcbcc3520e",
+      "title": "丽水市烟花爆竹经营燃放管理规定",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "ff8081819ad93f33019ae83b31f03814",
+      "title": "天津市民营经济促进条例",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "ff808181971b83ab0197b0fdb53a0293",
+      "title": "安顺市人民代表大会常务委员会关于促进算力产业发展的决定",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "ff808181971b89730197e2b213087050",
+      "title": "长沙市人民代表大会常务委员会关于加强圭塘河宪法公园使用管理的决定",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "ff8081817e3404aa017e4715d5d51c91",
+      "title": "丽水市扬尘污染防治规定",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "ff80808174bf92f10174cd9dd0f30828",
+      "title": "丽水市城市养犬管理规定",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "2c90e5ba681ce0d401685adfae7a1003",
+      "title": "丽水市南明湖保护管理条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "2c90e5bb6200722a01646ec7aa4a00f2",
+      "title": "揭阳市生活垃圾管理条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "2c90e5bb6165a6ae016168d57fa900da",
+      "title": "丽水市饮用水水源保护条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "4028abcc6127779301612811377451a7",
+      "title": "丽水市城市市容和环境卫生管理条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "e3ded07ad37041288324ef541e50c083",
+      "title": "新疆维吾尔自治区人民代表大会常务委员会关于修改《新疆维吾尔自治区地质环境保护条例》等四部地方性法规的决定",
+      "change_type": "removed",
+      "old_value": "",
+      "new_value": "",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "fdd9fa1a53f2472ba2368af956a24e9b",
+      "title": "上海市人民代表大会常务委员会关于修改《上海市浦东新区建立高水平知识产权保护制度若干规定》等2件地方性法规的决定",
+      "change_type": "removed",
+      "old_value": "",
+      "new_value": "",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "21da7cc118194ba5a21e68afee3eb5ce",
+      "title": "常德市人民代表大会常务委员会关于修改《常德市人民代表大会及其常务委员会制定地方性法规条例》等地方性法规的决定",
+      "change_type": "removed",
+      "old_value": "",
+      "new_value": "",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "ff80818187c29b500188243b0c11027f",
+      "title": "长春市人民代表大会议事规则",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "ff8081817fd9859b01803bb2e9fc4c92",
+      "title": "广西壮族自治区人口和计划生育条例",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "ff8081817edd5786017ee7e63aa81aed",
+      "title": "深圳市人民代表大会常务委员会关于修改《深圳市建设工程质量管理条例》的决定",
+      "change_type": "removed",
+      "old_value": "",
+      "new_value": "",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "ff8081817d5f7fbc017d7519a3d40cdf",
+      "title": "广州市人民代表大会常务委员会关于清理广州市地方性法规中与民法典不一致条款的决定",
+      "change_type": "removed",
+      "old_value": "",
+      "new_value": "",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "ff80808175265dd40176ac5096322a07",
+      "title": "赣州市城市管理条例",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "ff8081817b14a0ad017b2ee8ee0936bb",
+      "title": "赣州市城市道路车辆通行管理规定",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "ff8081817b149d62017b2ef4765a30e7",
+      "title": "赣南客家围屋保护条例",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "ff8081817af258f1017b38e727201985",
+      "title": "赣州市人民代表大会常务委员会关于修改《赣州市城市管理条例》等3件地方性法规的决定",
+      "change_type": "removed",
+      "old_value": "",
+      "new_value": "",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "ff8080816eb1afb8016ebef839083a22",
+      "title": "深圳市人民代表大会常务委员会关于适时调整本市法规设定的行政审批的决定",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "df546b65261a45449ce5bc7b8c65428e",
+      "title": "西安市人民代表大会常务委员会关于修改《西安市城市饮用水源污染防治管理条例》等五部地方性法规的决定",
+      "change_type": "removed",
+      "old_value": "",
+      "new_value": "",
+      "detected_on": "2026-12-03"
+    },
+    {
+      "law_id": "ff8081817f3b9178017f795601234605",
+      "title": "西安市周丰镐、秦阿房宫、汉长安城和唐大明宫遗址保护管理条例",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2026-12-03"
     }
   ]
 }
