@@ -1,11 +1,11 @@
 {
-  "snapshot_date": "2026-12-11",
-  "laws": 32652,
-  "listed": 32566,
-  "with_content": 27828,
+  "snapshot_date": "2026-12-12",
+  "laws": 32653,
+  "listed": 32567,
+  "with_content": 27829,
   "unreadable": 4795,
   "by_source": {
-    "flk": 31835,
+    "flk": 31836,
     "mee": 72,
     "mem": 76,
     "mohurd": 88,
@@ -14,14 +14,6 @@
     "samr": 254
   },
   "recent_changes": [
-    {
-      "law_id": "ff8080816f3cbb3c016f41114f6314e8",
-      "title": "无障碍环境建设条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-08"
-    },
     {
       "law_id": "ff8080816f3cbb3c016f4105e23c11d3",
       "title": "太湖流域管理条例",
@@ -413,6 +405,14 @@
       "old_value": "有效",
       "new_value": "已修改",
       "detected_on": "2026-12-11"
+    },
+    {
+      "law_id": "ff8081819ff54a6401a0e722122f3ca3",
+      "title": "最高人民法院关于生态环境侵权案件适用禁止令保全措施的若干规定",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-12"
     }
   ]
 }
