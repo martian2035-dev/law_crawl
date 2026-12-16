@@ -1,7 +1,7 @@
 {
-  "snapshot_date": "2026-12-16",
+  "snapshot_date": "2026-12-17",
   "laws": 32669,
-  "listed": 32583,
+  "listed": 32582,
   "with_content": 27845,
   "unreadable": 4795,
   "by_source": {
@@ -14,14 +14,6 @@
     "samr": 254
   },
   "recent_changes": [
-    {
-      "law_id": "ff80818186024e9601860b075c3b2b8a",
-      "title": "长治市漳河流域生态修复与保护条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-11"
-    },
     {
       "law_id": "ff808181a22bcb4901a24e3084166674",
       "title": "西安市土地储备条例",
@@ -413,6 +405,14 @@
       "old_value": "有效",
       "new_value": "已修改",
       "detected_on": "2026-12-16"
+    },
+    {
+      "law_id": "ff8081817d2837d2017d30a2b6911503",
+      "title": "长沙市沩山风景名胜区条例",
+      "change_type": "removed",
+      "old_value": "已修改",
+      "new_value": "",
+      "detected_on": "2026-12-17"
     }
   ]
 }
