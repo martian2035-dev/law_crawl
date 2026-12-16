@@ -1,11 +1,11 @@
 {
-  "snapshot_date": "2026-12-15",
-  "laws": 32653,
-  "listed": 32567,
-  "with_content": 27829,
+  "snapshot_date": "2026-12-16",
+  "laws": 32669,
+  "listed": 32583,
+  "with_content": 27845,
   "unreadable": 4795,
   "by_source": {
-    "flk": 31836,
+    "flk": 31852,
     "mee": 72,
     "mem": 76,
     "mohurd": 88,
@@ -14,222 +14,6 @@
     "samr": 254
   },
   "recent_changes": [
-    {
-      "law_id": "ff8080816f3cbb3c016f4105e23c11d3",
-      "title": "太湖流域管理条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-08"
-    },
-    {
-      "law_id": "ff8080816f3cbb3c016f40fb7e520f9f",
-      "title": "土地复垦条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-08"
-    },
-    {
-      "law_id": "ff8080816f3cbb3c016f411e99ab1864",
-      "title": "长江三峡工程建设移民条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-08"
-    },
-    {
-      "law_id": "ff8080816f3e98bd016f4251197404e8",
-      "title": "中华人民共和国抗旱条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-08"
-    },
-    {
-      "law_id": "ff808181a1cf04ce01a215b858fc25ea",
-      "title": "台州市自建房屋安全管理规定",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "尚未生效",
-      "detected_on": "2026-12-11"
-    },
-    {
-      "law_id": "a8ad2c108b6e43dba211a4384afa85d2",
-      "title": "长治市人民代表大会常务委员会关于废止《长治市禁止燃放烟花爆竹规定》的决定",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "",
-      "detected_on": "2026-12-11"
-    },
-    {
-      "law_id": "0eeacbe49dd24a42a9a28eece2723ddc",
-      "title": "晋中市人民代表大会常务委员会关于废止《晋中市禁止燃放烟花爆竹规定》的决定",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "",
-      "detected_on": "2026-12-11"
-    },
-    {
-      "law_id": "a510167fec44456a9560be5101df19b2",
-      "title": "大同市人民代表大会常务委员会关于废止《大同市燃煤污染防治条例》等四部地方性法规的决定",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "",
-      "detected_on": "2026-12-11"
-    },
-    {
-      "law_id": "ff808181a22bcb4901a239d616c638fe",
-      "title": "山西省公路条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "尚未生效",
-      "detected_on": "2026-12-11"
-    },
-    {
-      "law_id": "ff808181a1440cda01a1af96e51272de",
-      "title": "山西省爱国卫生与健康促进条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "尚未生效",
-      "detected_on": "2026-12-11"
-    },
-    {
-      "law_id": "ff808181a22bc96801a2404dac094ace",
-      "title": "最高人民法院关于审理涉及刑事犯罪的民事纠纷案件若干问题的规定",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-11"
-    },
-    {
-      "law_id": "ff808181a144173201a186ab915d7819",
-      "title": "长治市沁河流域生态保护与修复条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-11"
-    },
-    {
-      "law_id": "ff808181a1440bbc01a186b396903e27",
-      "title": "长治市漳河流域生态修复与保护条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-11"
-    },
-    {
-      "law_id": "ff808181a1440cda01a186a9f0a63e3b",
-      "title": "长治市大气污染防治条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-11"
-    },
-    {
-      "law_id": "ff808181a1440cda01a186b2dd643e9e",
-      "title": "长治市辛安泉饮用水水源地保护条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-11"
-    },
-    {
-      "law_id": "ff8081819ff54ab801a1398206d1220b",
-      "title": "吕梁市横泉水库饮用水水源保护条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-11"
-    },
-    {
-      "law_id": "ff808181a1440cda01a186b1fa7b3e97",
-      "title": "长治市生活垃圾分类管理条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-11"
-    },
-    {
-      "law_id": "8ea5ee7950674aa7b8da4de05342c87e",
-      "title": "吕梁市人民代表大会常务委员会关于修改《吕梁市大气污染防治条例》等八部地方性法规的决定",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "",
-      "detected_on": "2026-12-11"
-    },
-    {
-      "law_id": "3bb2cb538a614f85a0ce33bfdf45d0a2",
-      "title": "长治市人民代表大会常务委员会关于修改《长治市辛安泉饮用水水源地保护条例》等五部地方性法规的决定",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "",
-      "detected_on": "2026-12-11"
-    },
-    {
-      "law_id": "ff808181a1440bbc01a181b17b621fe2",
-      "title": "运城市城市建筑垃圾管理条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-11"
-    },
-    {
-      "law_id": "ff808181a1440bbc01a181b352f71fec",
-      "title": "运城市大气污染防治条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-11"
-    },
-    {
-      "law_id": "08a79203db8b454d9bddec6b20e36095",
-      "title": "晋中市人民代表大会常务委员会关于修改《晋中市餐厨废弃物管理条例》等七部地方法规和废止《晋中市燃煤污染防治条例》的决定",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "",
-      "detected_on": "2026-12-11"
-    },
-    {
-      "law_id": "ff808181a1440bbc01a1814025101a43",
-      "title": "忻州市乡村人居环境治理促进条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-11"
-    },
-    {
-      "law_id": "ff808181a144173201a1813f031c5339",
-      "title": "忻州市大气污染防治条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-11"
-    },
-    {
-      "law_id": "2137fb13e9494fd2979866b6992e7774",
-      "title": "忻州市人民代表大会常务委员会关于修改《忻州市大气污染防治条例》《忻州市乡村人居环境治理促进条例》两部地方性法规的决定",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "",
-      "detected_on": "2026-12-11"
-    },
-    {
-      "law_id": "ff808181927f0e7b01941b84ede7685d",
-      "title": "长治市辛安泉饮用水水源地保护条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-11"
-    },
-    {
-      "law_id": "ff8081819dba0be4019dd204e1264f2d",
-      "title": "长治市沁河流域生态修复与保护条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-11"
-    },
     {
       "law_id": "ff80818186024e9601860b075c3b2b8a",
       "title": "长治市漳河流域生态修复与保护条例",
@@ -413,6 +197,222 @@
       "old_value": "",
       "new_value": "有效",
       "detected_on": "2026-12-12"
+    },
+    {
+      "law_id": "ff808181a22bcb4901a27c8f8d7f2f29",
+      "title": "生产安全事故隐患排查治理条例",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "尚未生效",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "law_id": "ff8081819ff54a6401a13fd9d1617356",
+      "title": "海南经济特区禁止一次性不可降解塑料制品规定",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "law_id": "0e6214312221459abe83af63b4bb29f8",
+      "title": "海南省人民代表大会常务委员会关于修改《海南省建筑垃圾管理规定》等七件地方性法规的决定",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "law_id": "ff808181a22bc20001a23600e6e4281f",
+      "title": "辽宁省地下水管理条例",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "尚未生效",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "law_id": "ff808181a22bcb4901a23652bd3a2f92",
+      "title": "辽宁省大气污染防治条例",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "law_id": "ff808181a22bc96801a23660892c2b33",
+      "title": "辽宁省消防条例",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "law_id": "ff808181a22bcb4901a23652bd142f8f",
+      "title": "辽宁省大伙房饮用水水源保护条例",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "law_id": "ff808181a22bc20001a23652bc712918",
+      "title": "辽宁省水污染防治条例",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "law_id": "ff808181a22bc96801a23652bcc12ab9",
+      "title": "辽宁省医疗废物管理条例",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "law_id": "ff808181a22bc20001a23652bc732919",
+      "title": "辽宁省机动车污染防治条例",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "law_id": "ff808181a22bc96801a23652bcc42aba",
+      "title": "辽宁省防沙治沙条例",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "law_id": "ff808181a22bcb4901a23652bdd42f93",
+      "title": "辽宁省固体废物污染环境防治条例",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "law_id": "b9f6fc7de15248f8b6d6319e99a6ab6e",
+      "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省消防条例》的决定",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "law_id": "b1e8f56663144a9d81ea269cf0623d6e",
+      "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省防沙治沙条例》等七件地方性法规的决定",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "law_id": "cf7381b2575f4dae910ea64dadd00b04",
+      "title": "丹东市人民代表大会常务委员会关于废止《丹东鸭绿江口湿地国家级自然保护区管理条例》的决定",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "law_id": "ff808181923a4d0c019271611f113d7a",
+      "title": "海南经济特区禁止一次性不可降解塑料制品规定",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "law_id": "ff808181927f0931019325530cb6751c",
+      "title": "辽宁省固体废物污染环境防治条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "law_id": "ff8081818225814401825da9490e2d96",
+      "title": "辽宁省消防条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "law_id": "ff80818180e0a61301811401fbbc0e21",
+      "title": "辽宁省水污染防治条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "law_id": "ff80818180e0a441018113ff782c0e65",
+      "title": "辽宁省大气污染防治条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "law_id": "ff8081817c26c588017c305b3d6028e3",
+      "title": "辽宁省医疗废物管理条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "law_id": "ff808181a22bcb4901a230921d9a1367",
+      "title": "江西省土壤污染防治条例",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "law_id": "ff80808171e9e1810171ee0acc98082a",
+      "title": "辽宁省机动车污染防治条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "law_id": "ff80808171e9e1810171ee1907fb08ba",
+      "title": "辽宁省大伙房饮用水水源保护条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "law_id": "2c90e5b96214c501016482015f106a8e",
+      "title": "丹东鸭绿江口湿地国家级自然保护区管理条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已废止",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "law_id": "4028abcc6127779301612830212d73a8",
+      "title": "丹东鸭绿江口湿地国家级自然保护区管理条例",
+      "change_type": "status",
+      "old_value": "已修改",
+      "new_value": "已废止",
+      "detected_on": "2026-12-16"
+    },
+    {
+      "law_id": "4028abcc6127779301612810c552512e",
+      "title": "辽宁省防沙治沙条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-16"
     }
   ]
 }
