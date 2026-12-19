@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-19",
+  "snapshot_date": "2026-12-20",
   "laws": 32720,
   "listed": 32630,
   "with_content": 27896,
@@ -14,78 +14,6 @@
     "samr": 254
   },
   "recent_changes": [
-    {
-      "law_id": "0952eca0f35b4577bcff732f5d524706",
-      "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省科技创新条例》的决定",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "",
-      "detected_on": "2026-12-19"
-    },
-    {
-      "law_id": "536d77f039114e97b48122614e94ce65",
-      "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省人民代表大会代表议案工作条例》的决定",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "",
-      "detected_on": "2026-12-19"
-    },
-    {
-      "law_id": "ff8081819fad3f6e019feecff5121a85",
-      "title": "西安市湿地保护条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-19"
-    },
-    {
-      "law_id": "ff8081819fad3f6e019feece61a01a64",
-      "title": "西安市秦岭生态环境保护条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-19"
-    },
-    {
-      "law_id": "ff8081819fad4019019feecf85e936dc",
-      "title": "西安市村镇建设条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-19"
-    },
-    {
-      "law_id": "ff8081819fad31e2019feecda98719d1",
-      "title": "西安市黑河引水系统保护条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-19"
-    },
-    {
-      "law_id": "ff8081819fad31e2019feecf99dc19df",
-      "title": "西安市土地储备条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-19"
-    },
-    {
-      "law_id": "ff8081819fad3f6e019feecfb0db1a74",
-      "title": "西安市周丰镐、秦阿房宫、汉长安城和唐大明宫遗址保护管理条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-19"
-    },
-    {
-      "law_id": "ff8081819fad3f6e019feec8786919fe",
-      "title": "西安市城市污水处理和再生水利用条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-19"
-    },
     {
       "law_id": "ff8081819fad3f6e019feecfc6df1a77",
       "title": "西安市旅游条例",
@@ -413,6 +341,78 @@
       "old_value": "有效",
       "new_value": "",
       "detected_on": "2026-12-19"
+    },
+    {
+      "law_id": "ff8081819aedd494019b0249fffc129e",
+      "title": "沧州市南大港湿地保护规定",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-20"
+    },
+    {
+      "law_id": "ff8081818b287dfc018b45c012dc09d8",
+      "title": "沧州市餐厨垃圾管理条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-20"
+    },
+    {
+      "law_id": "ff808181844232f70185761ff99c5c59",
+      "title": "沧州市排水与污水处理条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-20"
+    },
+    {
+      "law_id": "ff8081817ac3a6dc017ac822c1c21987",
+      "title": "沧州市禁止燃放烟花爆竹规定",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-20"
+    },
+    {
+      "law_id": "ff808081752b7d4301756e17372f3f26",
+      "title": "沧州市城市建筑垃圾管理条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-20"
+    },
+    {
+      "law_id": "2c90e5ba67fb093a01681222b847010b",
+      "title": "新疆维吾尔自治区大气污染防治条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-20"
+    },
+    {
+      "law_id": "ff8080816eb1afb8016ec9c9765534b4",
+      "title": "新疆维吾尔自治区野生植物保护条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-20"
+    },
+    {
+      "law_id": "ff8080816eb1afb8016ec9b9c84232eb",
+      "title": "新疆维吾尔自治区环境保护条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已废止",
+      "detected_on": "2026-12-20"
+    },
+    {
+      "law_id": "4028abcc61277793016128878f633eed",
+      "title": "新疆维吾尔自治区环境保护条例",
+      "change_type": "status",
+      "old_value": "已修改",
+      "new_value": "已废止",
+      "detected_on": "2026-12-20"
     }
   ]
 }
