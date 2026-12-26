@@ -1,7 +1,7 @@
 {
-  "snapshot_date": "2026-12-26",
+  "snapshot_date": "2026-12-27",
   "laws": 32902,
-  "listed": 32793,
+  "listed": 32811,
   "with_content": 28078,
   "unreadable": 4795,
   "by_source": {
@@ -14,166 +14,6 @@
     "samr": 254
   },
   "recent_changes": [
-    {
-      "law_id": "ff808181a22bcb4901a2966d85217dd8",
-      "title": "湖北省各级人民代表大会常务委员会监督条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "尚未生效",
-      "detected_on": "2026-12-25"
-    },
-    {
-      "law_id": "ff808181a22bc20001a296761f6e4eb0",
-      "title": "湖北省废弃物循环利用条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "尚未生效",
-      "detected_on": "2026-12-25"
-    },
-    {
-      "law_id": "ff808181a22bc20001a29678e04e4f17",
-      "title": "湖北省碳市场建设促进条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "尚未生效",
-      "detected_on": "2026-12-25"
-    },
-    {
-      "law_id": "ff808181a22bc96801a2967b64ad4ee6",
-      "title": "湖北省反间谍工作条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "尚未生效",
-      "detected_on": "2026-12-25"
-    },
-    {
-      "law_id": "ff808181a22bc20001a29672e41c4e87",
-      "title": "湖北省粮食安全保障条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "尚未生效",
-      "detected_on": "2026-12-25"
-    },
-    {
-      "law_id": "ff808181a1440cda01a1612792e304fa",
-      "title": "贺州市黄姚古镇保护条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-25"
-    },
-    {
-      "law_id": "1ef3115969ef46a49f98f3a1391c0dc4",
-      "title": "贺州市人民代表大会常务委员会关于修改《贺州市黄姚古镇保护条例》的决定",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "",
-      "detected_on": "2026-12-25"
-    },
-    {
-      "law_id": "ff8081819ff54a6401a022381c7c67d4",
-      "title": "崇左市养犬管理规定",
-      "change_type": "restored",
-      "old_value": "",
-      "new_value": "尚未生效",
-      "detected_on": "2026-12-25"
-    },
-    {
-      "law_id": "ff808181971b83ab019781f1bfad0f96",
-      "title": "邢台市百泉泉域水资源保护条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-25"
-    },
-    {
-      "law_id": "ff8081818c24da9e018c90d0b6f81758",
-      "title": "北京市建筑绿色发展条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-25"
-    },
-    {
-      "law_id": "ff80818187aa33300187b736cc582548",
-      "title": "邢台市城市市容和环境卫生管理条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-25"
-    },
-    {
-      "law_id": "ff8081818364d9f60183ee15cac9236c",
-      "title": "北京市土壤污染防治条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-25"
-    },
-    {
-      "law_id": "ff8081817e008c43017e056117db0e48",
-      "title": "邢台市文明行为促进条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-25"
-    },
-    {
-      "law_id": "ff8081817c7932cd017c81e9f8d73352",
-      "title": "北京市市容环境卫生条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-25"
-    },
-    {
-      "law_id": "ff80808177e75f88017857d1e40c7657",
-      "title": "北京市生活垃圾管理条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-25"
-    },
-    {
-      "law_id": "ff80808172b5f24f0172e55ed1d51955",
-      "title": "北京市危险废物污染环境防治条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-25"
-    },
-    {
-      "law_id": "ff8080817217c6df01722ae016140866",
-      "title": "北京市文明行为促进条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-25"
-    },
-    {
-      "law_id": "ff808081713927d1017176753e284977",
-      "title": "北京市机动车和非道路移动机械排放污染防治条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-25"
-    },
-    {
-      "law_id": "ff80808172b5fee80172da4962961083",
-      "title": "邢台市工业企业大气污染防治条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-25"
-    },
-    {
-      "law_id": "ff8080816eea6bee016eee589cf8077f",
-      "title": "北京市湿地保护条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-25"
-    },
     {
       "law_id": "2c90e5b9681cdbbd01688352e3d11988",
       "title": "邢台市城乡生活垃圾处理一体化管理条例",
@@ -413,6 +253,166 @@
       "old_value": "已废止",
       "new_value": "",
       "detected_on": "2026-12-26"
+    },
+    {
+      "law_id": "ff8081819ff54ab801a069fab36627f3",
+      "title": "毕节市饮用水水源保护条例",
+      "change_type": "restored",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "law_id": "ff8081819ff541ea01a069fbd1c4371c",
+      "title": "毕节市百里杜鹃风景名胜区条例",
+      "change_type": "restored",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "law_id": "ff8081819ff54a6401a069fffee402f2",
+      "title": "毕节市乡村环境卫生管理条例",
+      "change_type": "restored",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "law_id": "ff8081819ff54a6401a069ff634902e2",
+      "title": "毕节市文明行为促进条例",
+      "change_type": "restored",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "law_id": "ff808181a1cf000801a20b96452f1ba2",
+      "title": "茂名市畜禽养殖污染防治条例",
+      "change_type": "restored",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "law_id": "ff808181a1cf04ce01a20ba81cc46f08",
+      "title": "茂名市文明行为促进条例",
+      "change_type": "restored",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "law_id": "ff808181a1cf000801a20ba234b11c42",
+      "title": "茂名市森林防火联防条例",
+      "change_type": "restored",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "law_id": "ff808181a1cf04ce01a20bad23de6f30",
+      "title": "茂名市烟花爆竹安全管理条例",
+      "change_type": "restored",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "law_id": "ff808181a1cf000801a20b99abca1bd8",
+      "title": "茂名市古荔枝树保护条例",
+      "change_type": "restored",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "law_id": "ff808181a1cf065401a20b92f59469cd",
+      "title": "茂名市城市市容和环境卫生管理条例",
+      "change_type": "restored",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "law_id": "ff808181a1cf04ce01a20ba59f5a6ef3",
+      "title": "茂名市生活垃圾分类管理条例",
+      "change_type": "restored",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "law_id": "ff808181a1cf065401a20b9c86a86a62",
+      "title": "茂名市化橘红保护发展条例",
+      "change_type": "restored",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "law_id": "ff808181a1cf04ce01a20b9f6e766ebb",
+      "title": "茂名市露天矿生态公园保护管理条例",
+      "change_type": "restored",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "law_id": "ff808181a1cf04ce01a20b83bbe26d4f",
+      "title": "中山市排水管理条例",
+      "change_type": "restored",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "law_id": "ff808181a1cf000801a20b8e5a151b28",
+      "title": "茂名市高州水库水质保护条例",
+      "change_type": "restored",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "law_id": "ff808181a1cf04ce01a20b802c406cfa",
+      "title": "中山市工业固体废物污染环境防治条例",
+      "change_type": "restored",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "law_id": "ff808181a1cf065401a20b892c716968",
+      "title": "中山市水环境保护条例",
+      "change_type": "restored",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "law_id": "4028abcc612777930161284a6586094a",
+      "title": "辽宁省水能资源开发利用管理条例",
+      "change_type": "restored",
+      "old_value": "",
+      "new_value": "已废止",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "law_id": "4028abcc612777930161285d09211c42",
+      "title": "鞍山市制定地方性法规条例",
+      "change_type": "restored",
+      "old_value": "",
+      "new_value": "已废止",
+      "detected_on": "2026-12-27"
+    },
+    {
+      "law_id": "4028abcc61277793016127cbb7f80c09",
+      "title": "青岛市崂山风景区条例",
+      "change_type": "removed",
+      "old_value": "已修改",
+      "new_value": "",
+      "detected_on": "2026-12-27"
     }
   ]
 }
