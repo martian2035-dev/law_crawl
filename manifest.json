@@ -1,7 +1,7 @@
 {
-  "snapshot_date": "2026-12-27",
+  "snapshot_date": "2026-12-28",
   "laws": 32902,
-  "listed": 32811,
+  "listed": 32810,
   "with_content": 28078,
   "unreadable": 4795,
   "by_source": {
@@ -14,30 +14,6 @@
     "samr": 254
   },
   "recent_changes": [
-    {
-      "law_id": "2c90e5b9681cdbbd01688352e3d11988",
-      "title": "邢台市城乡生活垃圾处理一体化管理条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-25"
-    },
-    {
-      "law_id": "2c90e5ba64fa820601657a64f9a30aab",
-      "title": "邢台市河道采砂管理条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-25"
-    },
-    {
-      "law_id": "2c90e5bb6200722a01638a6402e24ac5",
-      "title": "贺州市黄姚古镇保护条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-25"
-    },
     {
       "law_id": "2c90e5bb6200722a0164882eac9002eb",
       "title": "北京经济技术开发区条例",
@@ -413,6 +389,30 @@
       "old_value": "已修改",
       "new_value": "",
       "detected_on": "2026-12-27"
+    },
+    {
+      "law_id": "4028abcc61277793016127cbb7f80c09",
+      "title": "青岛市崂山风景区条例",
+      "change_type": "restored",
+      "old_value": "",
+      "new_value": "已修改",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "law_id": "4028abcc612777930161284a6586094a",
+      "title": "辽宁省水能资源开发利用管理条例",
+      "change_type": "removed",
+      "old_value": "已废止",
+      "new_value": "",
+      "detected_on": "2026-12-28"
+    },
+    {
+      "law_id": "4028abcc612777930161285d09211c42",
+      "title": "鞍山市制定地方性法规条例",
+      "change_type": "removed",
+      "old_value": "已废止",
+      "new_value": "",
+      "detected_on": "2026-12-28"
     }
   ]
 }
