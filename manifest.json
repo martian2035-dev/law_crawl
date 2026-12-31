@@ -1,11 +1,11 @@
 {
-  "snapshot_date": "2026-12-30",
-  "laws": 32964,
-  "listed": 32868,
-  "with_content": 28140,
+  "snapshot_date": "2026-12-31",
+  "laws": 33052,
+  "listed": 32937,
+  "with_content": 28228,
   "unreadable": 4795,
   "by_source": {
-    "flk": 32146,
+    "flk": 32234,
     "mee": 72,
     "mem": 77,
     "mohurd": 88,
@@ -15,404 +15,404 @@
   },
   "recent_changes": [
     {
-      "law_id": "ff808081736ba7420174205c544d6e0e",
-      "title": "广州市巡游出租汽车客运管理条例",
-      "change_type": "removed",
+      "law_id": "2c90e5b96c128b4c016e01dca9d95393",
+      "title": "雅安市村级河（湖）长制条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "ff8080816f21a161016f3bd03c016e2f",
+      "title": "长春市房屋登记条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已废止",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "ff8080816f3cbb3c016f457fc14f26b6",
+      "title": "长春市森林资源管理条例",
+      "change_type": "status",
       "old_value": "已修改",
-      "new_value": "",
-      "detected_on": "2026-12-29"
-    },
-    {
-      "law_id": "ff8080816eb1afb8016ec08fae330273",
-      "title": "贵阳市水库管理办法",
-      "change_type": "removed",
-      "old_value": "有效",
-      "new_value": "",
-      "detected_on": "2026-12-29"
-    },
-    {
-      "law_id": "4028abcc612777930161287678263463",
-      "title": "河北省人民代表大会常务委员会议事规则",
-      "change_type": "removed",
-      "old_value": "已废止",
-      "new_value": "",
-      "detected_on": "2026-12-29"
-    },
-    {
-      "law_id": "4028abcc6127779301612875cf1b33b2",
-      "title": "河北省实施《中华人民共和国红十字会法》办法",
-      "change_type": "removed",
-      "old_value": "已废止",
-      "new_value": "",
-      "detected_on": "2026-12-29"
-    },
-    {
-      "law_id": "4028abcc6127779301612876d5df34c2",
-      "title": "河北省种畜禽管理条例",
-      "change_type": "removed",
-      "old_value": "已废止",
-      "new_value": "",
-      "detected_on": "2026-12-29"
-    },
-    {
-      "law_id": "4028abcc612777930161286e61ef2ca1",
-      "title": "河北省城市建设监察条例",
-      "change_type": "removed",
-      "old_value": "已废止",
-      "new_value": "",
-      "detected_on": "2026-12-29"
-    },
-    {
-      "law_id": "ff808181a22bc20001a29cba3af376ca",
-      "title": "长春市饮用水水源保护条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "ff808181a22bcb4901a29cb9813529c0",
-      "title": "长春市生活垃圾分类管理条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "ff808181a22bc20001a29cb7d9e376b2",
-      "title": "长春市农作物秸秆露天禁烧和综合利用管理条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "ff808181a22bc20001a29ca0515e74c3",
-      "title": "松原市爱国卫生条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "ff808181a22bc96801a29ca7191373eb",
-      "title": "松原市生活垃圾分类管理条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "ff808181a22bc20001a29ca324c274f3",
-      "title": "松原市城市建筑垃圾管理条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "ff808181a22bcb4901a29caae57a2804",
-      "title": "松原市农村人居环境治理条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "ff808181a22bcb4901a29ca1e2542744",
-      "title": "松原市城市绿化条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "2a0ec3d233bc4c93aac8bce1c202fd5d",
-      "title": "松原市人民代表大会常务委员会关于修改《松原市城市绿化条例》等五部地方性法规的决定",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "ff808181a22bc20001a29b85030b68e6",
-      "title": "吉林省大气污染防治条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "ff808181a22bc96801a29b89c8e16873",
-      "title": "吉林省辽河流域水环境保护条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "ff808181a22bcb4901a29b8b755c1a49",
-      "title": "吉林省松花江流域水生态环境保护条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "ff808181a22bcb4901a29b8a971e1a33",
-      "title": "吉林省生态环境保护条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "ff808181a22bc20001a29b8d60886969",
-      "title": "吉林省危险废物污染环境防治条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "ff808181a22bc96801a29b805ec06806",
-      "title": "吉林省城市市容和环境卫生管理条例",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "dd171da16e564b488c6a113c0893657b",
-      "title": "山东省人民代表大会常务委员会关于修改《山东省人民代表大会常务委员会关于山东省应税大气污染物水污染物具体适用税额和同一排放口征收环境保护税的应税污染物项目数的决定》《山东省人民代表大会常务委员会关于山东省资源税具体适用税率、计征方式和免征或者减征办法的决定》的决定",
-      "change_type": "added",
-      "old_value": "",
-      "new_value": "",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "b96c5e897f674c969483af84fc11b61e",
-      "title": "永州市人民代表大会常务委员会关于修改《永州市公园广场管理条例》等地方性法规的决定",
-      "change_type": "restored",
-      "old_value": "",
-      "new_value": "",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "ff8081819b697220019b6e3d7e792297",
-      "title": "松原市城市建筑垃圾管理条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "ff8081819b697220019b6de480e01bf5",
-      "title": "吉林省城市市容和环境卫生管理条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "ff80818198a7eafa0198f06e1df55f40",
-      "title": "松原市生活垃圾分类管理条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "ff80818198a7ecd40199033b33a63fd7",
-      "title": "吉林省松花江流域水生态环境保护条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "ff80818185e7f939018600aed0563053",
-      "title": "长春市农作物秸秆露天禁烧和综合利用管理条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "ff8081818364d9f601841754c1f72cb7",
-      "title": "吉林省大气污染防治条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "ff80818181a9352f0181b359638b11a3",
-      "title": "松原市爱国卫生条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "ff8081817e581772017e754f370278ba",
-      "title": "长春市饮用水水源保护条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "ff8081817dc68bb1017dc71cb38b018f",
-      "title": "吉林省危险废物污染环境防治条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "ff808081777d07c50177b3408dbb24b3",
-      "title": "凉山彝族自治州森林草原防灭火条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "ff80808176f4df37017738ca97bf58d3",
-      "title": "吉林省生态环境保护条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "ff808081752b7d43017688b9499b15c7",
-      "title": "松原市农村人居环境治理条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "ff80808172b5f24f0172dfc7e25314eb",
-      "title": "松原市城市绿化条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "ff808081736ba7420174205c544d6e0e",
-      "title": "广州市巡游出租汽车客运管理条例",
-      "change_type": "restored",
-      "old_value": "",
-      "new_value": "已修改",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "ff8080816f21a161016f3b4697326c8a",
-      "title": "吉林省辽河流域水环境保护条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "2c90e5b96c128b4c016c6a96f8da04dc",
-      "title": "长春市生活垃圾分类管理条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "ff8080816eb1afb8016ec08fae330273",
-      "title": "贵阳市水库管理办法",
-      "change_type": "restored",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "4028abcc612777930161287678263463",
-      "title": "河北省人民代表大会常务委员会议事规则",
-      "change_type": "restored",
-      "old_value": "",
       "new_value": "已废止",
-      "detected_on": "2026-12-30"
+      "detected_on": "2026-12-31"
     },
     {
-      "law_id": "4028abcc6127779301612875cf1b33b2",
-      "title": "河北省实施《中华人民共和国红十字会法》办法",
-      "change_type": "restored",
-      "old_value": "",
-      "new_value": "已废止",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "4028abcc6127779301612876d5df34c2",
-      "title": "河北省种畜禽管理条例",
-      "change_type": "restored",
-      "old_value": "",
-      "new_value": "已废止",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "4028abcc612777930161286e61ef2ca1",
-      "title": "河北省城市建设监察条例",
-      "change_type": "restored",
-      "old_value": "",
-      "new_value": "已废止",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "ff8081819ff54ab801a060f7ffce7530",
-      "title": "永州市饮用水水源地保护规定",
-      "change_type": "removed",
+      "law_id": "2c90e5bb681ce12801682749d2a00163",
+      "title": "绥化市城市公园条例",
+      "change_type": "status",
       "old_value": "有效",
-      "new_value": "",
-      "detected_on": "2026-12-30"
+      "new_value": "已修改",
+      "detected_on": "2026-12-31"
     },
     {
-      "law_id": "ff8081819150415e019169911c1f3e09",
-      "title": "秦皇岛市爱国卫生条例",
-      "change_type": "removed",
-      "old_value": "已修改",
-      "new_value": "",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "ff8081819150458d019169ae5ef6390e",
-      "title": "秦皇岛市海岸线保护条例",
-      "change_type": "removed",
-      "old_value": "已修改",
-      "new_value": "",
-      "detected_on": "2026-12-30"
-    },
-    {
-      "law_id": "ff808181a22bc20001a230d24b881254",
-      "title": "江西省各级人民代表大会常务委员会规范性文件备案审查条例",
-      "change_type": "removed",
+      "law_id": "2c90e5bb65c68cfd0167df4acec0410b",
+      "title": "临沧市城乡清洁条例",
+      "change_type": "status",
       "old_value": "有效",
-      "new_value": "",
-      "detected_on": "2026-12-30"
+      "new_value": "已修改",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "2c90e5ba6200715a01643add290976fc",
+      "title": "曲靖市建设工程施工现场管理条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "2c90e5bb6200722a01634d22fdf94372",
+      "title": "昭通市城市管理条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "2c90e5ba6200715a01630b1612b03ef9",
+      "title": "普洱市古茶树资源保护条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-31"
     },
     {
       "law_id": "ff8080816f3cbb3c016f40ee1f9e0bef",
       "title": "消耗臭氧层物质管理条例",
-      "change_type": "removed",
+      "change_type": "restored",
+      "old_value": "",
+      "new_value": "已修改",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "4028abcc612777930161282b303b6e26",
+      "title": "楚雄彝族自治州元谋土林保护管理条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "4028abcc61277793016128257fc767e3",
+      "title": "大理白族自治州乡村清洁条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "4028abcc612777930161282e865c71ea",
+      "title": "丽江市城市管理条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "ff8081819c230ed9019c26852e5111e6",
+      "title": "石家庄市大气污染防治条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "4028abcc61277793016127d314ea1250",
+      "title": "云南省普洱城市管理条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "4028abcc6127779301612871e03d2feb",
+      "title": "长春市陆生野生动物保护条例",
+      "change_type": "status",
       "old_value": "已修改",
-      "new_value": "",
-      "detected_on": "2026-12-30"
+      "new_value": "已废止",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "4028abcc61277793016127e8ecf3283d",
+      "title": "云南省玉溪城市管理条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "4028abcc61277793016127f82d7538c0",
+      "title": "长春市房屋登记条例",
+      "change_type": "status",
+      "old_value": "已修改",
+      "new_value": "已废止",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "4028abcc61277793016127c38e6a046f",
+      "title": "云南省丽江古城保护条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "4028abcc6127779301612825a90d6813",
+      "title": "长春市森林资源管理条例",
+      "change_type": "status",
+      "old_value": "已修改",
+      "new_value": "已废止",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "4028abcc612777930161287238c93042",
+      "title": "山东省资源综合利用条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已废止",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "4028abcc6127779301612887bccd3f13",
+      "title": "哈尔滨市磨盘山水库饮用水水源保护条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "4028abcc612777930161287aa22b3731",
+      "title": "哈尔滨市城市居民居住环境保护条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-31"
     },
     {
       "law_id": "4028abcc61277793016127e5d6a824f2",
       "title": "蚌埠市龙子湖景区条例",
+      "change_type": "restored",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "4028abcc612777930161283ec6037e41",
+      "title": "云南省曲靖城市管理条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "4028abcc61277793016127d9f36318da",
+      "title": "楚雄彝族自治州城乡规划建设管理条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "ff8081819ff54a6401a08df5053c47e5",
+      "title": "鄂州市扬尘污染防治条例",
       "change_type": "removed",
       "old_value": "有效",
       "new_value": "",
-      "detected_on": "2026-12-30"
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "ff8081819ff54ab801a08e344ac06575",
+      "title": "濮阳市马颊河保护条例",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "ff8081819ff541ea01a08e33a7f4710d",
+      "title": "濮阳市扬尘污染防治条例",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "ff8081819ff54a6401a08e36c3ba4eca",
+      "title": "濮阳市文明行为促进条例",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "ff8081819ff54ab801a08e35e2da65b2",
+      "title": "濮阳市农村生活垃圾治理条例",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "ff8081819ff541ea01a08e366a737168",
+      "title": "濮阳市不可降解塑料制品管理条例",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "ff8081819ff54ab801a0807d179f1087",
+      "title": "商丘市市区饮用水水源保护条例",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "ff8081819ff541ea01a0807c52af1d28",
+      "title": "商丘市城市扬尘污染防治条例",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "ff8081819ff541ea01a0807d96381d52",
+      "title": "商丘市黄河故道湿地保护条例",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "ff8081819ff54ab801a08e32a10b6541",
+      "title": "濮阳市大气污染防治条例",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "ff8081819ff54a6401a08e33369a4e41",
+      "title": "濮阳市散煤污染防治条例",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "ff8081819ff54a6401a08086bb637365",
+      "title": "开封市城市饮用水水源保护条例",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "ff8081819ff541ea01a08087307b1df5",
+      "title": "开封市河湖保护管理条例",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "ff8081819ff541ea01a08087a4e71dfe",
+      "title": "开封市贾鲁河保护条例",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "ff8081819ff54ab801a08086231d110f",
+      "title": "开封市扬尘污染防治条例",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "ff8081819ff541ea01a080880aa91dff",
+      "title": "开封市城市市容和环境卫生管理条例",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "269142e5461948eca629e67a402656af",
+      "title": "成都市人民代表大会常务委员会关于修改《成都市水污染防治条例》等十五件地方性法规的决定",
+      "change_type": "removed",
+      "old_value": "",
+      "new_value": "",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "cbd70fde2617456abf4dc6e6702c9564",
+      "title": "眉山市人民代表大会常务委员会关于修改《眉山市集中式饮用水水源地保护条例》等三件地方性法规的决定",
+      "change_type": "removed",
+      "old_value": "",
+      "new_value": "",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "ff80808177e75f880178591762307b93",
+      "title": "西安历史文化名城保护条例",
+      "change_type": "removed",
+      "old_value": "已修改",
+      "new_value": "",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "ff80808177e75f880178686efec21903",
+      "title": "西安市环境噪声污染防治条例",
+      "change_type": "removed",
+      "old_value": "已修改",
+      "new_value": "",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "ff80808177e75f8801786871a9e61940",
+      "title": "西安市会展业促进条例",
+      "change_type": "removed",
+      "old_value": "已修改",
+      "new_value": "",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "ff808081736ba742017433e308207860",
+      "title": "大同市市政设施管理办法",
+      "change_type": "removed",
+      "old_value": "已废止",
+      "new_value": "",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "4028abcc612777930161287697f93483",
+      "title": "河北省劳动和社会保障监察条例",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "4028abcc61277793016128767d9e3468",
+      "title": "河北省散居少数民族权益保障条例",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2026-12-31"
+    },
+    {
+      "law_id": "2c90e5b96c128b4c016d6cd442752cbe",
+      "title": "新疆维吾尔自治区扫除文盲条例",
+      "change_type": "removed",
+      "old_value": "已废止",
+      "new_value": "",
+      "detected_on": "2026-12-31"
     }
   ]
 }
