@@ -1,418 +1,418 @@
 {
-  "snapshot_date": "2026-12-31",
-  "laws": 33052,
-  "listed": 32937,
-  "with_content": 28228,
+  "snapshot_date": "2027-01-01",
+  "laws": 33134,
+  "listed": 33027,
+  "with_content": 28310,
   "unreadable": 4795,
   "by_source": {
-    "flk": 32234,
-    "mee": 72,
+    "flk": 32304,
+    "mee": 74,
     "mem": 77,
     "mohurd": 88,
-    "mot": 261,
+    "mot": 269,
     "nea": 66,
-    "samr": 254
+    "samr": 256
   },
   "recent_changes": [
     {
-      "law_id": "2c90e5b96c128b4c016e01dca9d95393",
-      "title": "雅安市村级河（湖）长制条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "ff8080816f21a161016f3bd03c016e2f",
-      "title": "长春市房屋登记条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已废止",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "ff8080816f3cbb3c016f457fc14f26b6",
-      "title": "长春市森林资源管理条例",
+      "law_id": "4028abcc61277793016127c5652f063b",
+      "title": "宁夏回族自治区人民代表大会代表建议、批评和意见办理工作条例",
       "change_type": "status",
       "old_value": "已修改",
       "new_value": "已废止",
-      "detected_on": "2026-12-31"
+      "detected_on": "2027-01-01"
     },
     {
-      "law_id": "2c90e5bb681ce12801682749d2a00163",
-      "title": "绥化市城市公园条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "2c90e5bb65c68cfd0167df4acec0410b",
-      "title": "临沧市城乡清洁条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "2c90e5ba6200715a01643add290976fc",
-      "title": "曲靖市建设工程施工现场管理条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "2c90e5bb6200722a01634d22fdf94372",
-      "title": "昭通市城市管理条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "2c90e5ba6200715a01630b1612b03ef9",
-      "title": "普洱市古茶树资源保护条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "ff8080816f3cbb3c016f40ee1f9e0bef",
-      "title": "消耗臭氧层物质管理条例",
-      "change_type": "restored",
-      "old_value": "",
-      "new_value": "已修改",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "4028abcc612777930161282b303b6e26",
-      "title": "楚雄彝族自治州元谋土林保护管理条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "4028abcc61277793016128257fc767e3",
-      "title": "大理白族自治州乡村清洁条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "4028abcc612777930161282e865c71ea",
-      "title": "丽江市城市管理条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "ff8081819c230ed9019c26852e5111e6",
-      "title": "石家庄市大气污染防治条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "4028abcc61277793016127d314ea1250",
-      "title": "云南省普洱城市管理条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "4028abcc6127779301612871e03d2feb",
-      "title": "长春市陆生野生动物保护条例",
-      "change_type": "status",
-      "old_value": "已修改",
-      "new_value": "已废止",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "4028abcc61277793016127e8ecf3283d",
-      "title": "云南省玉溪城市管理条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "4028abcc61277793016127f82d7538c0",
-      "title": "长春市房屋登记条例",
-      "change_type": "status",
-      "old_value": "已修改",
-      "new_value": "已废止",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "4028abcc61277793016127c38e6a046f",
-      "title": "云南省丽江古城保护条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "4028abcc6127779301612825a90d6813",
-      "title": "长春市森林资源管理条例",
-      "change_type": "status",
-      "old_value": "已修改",
-      "new_value": "已废止",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "4028abcc612777930161287238c93042",
-      "title": "山东省资源综合利用条例",
+      "law_id": "4028abcc61277793016128106f9750ce",
+      "title": "北京市测绘条例",
       "change_type": "status",
       "old_value": "有效",
       "new_value": "已废止",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "4028abcc6127779301612887bccd3f13",
-      "title": "哈尔滨市磨盘山水库饮用水水源保护条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "4028abcc612777930161287aa22b3731",
-      "title": "哈尔滨市城市居民居住环境保护条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "4028abcc61277793016127e5d6a824f2",
-      "title": "蚌埠市龙子湖景区条例",
-      "change_type": "restored",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "4028abcc612777930161283ec6037e41",
-      "title": "云南省曲靖城市管理条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "4028abcc61277793016127d9f36318da",
-      "title": "楚雄彝族自治州城乡规划建设管理条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "ff8081819ff54a6401a08df5053c47e5",
-      "title": "鄂州市扬尘污染防治条例",
-      "change_type": "removed",
-      "old_value": "有效",
-      "new_value": "",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "ff8081819ff54ab801a08e344ac06575",
-      "title": "濮阳市马颊河保护条例",
-      "change_type": "removed",
-      "old_value": "有效",
-      "new_value": "",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "ff8081819ff541ea01a08e33a7f4710d",
-      "title": "濮阳市扬尘污染防治条例",
-      "change_type": "removed",
-      "old_value": "有效",
-      "new_value": "",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "ff8081819ff54a6401a08e36c3ba4eca",
-      "title": "濮阳市文明行为促进条例",
-      "change_type": "removed",
-      "old_value": "有效",
-      "new_value": "",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "ff8081819ff54ab801a08e35e2da65b2",
-      "title": "濮阳市农村生活垃圾治理条例",
-      "change_type": "removed",
-      "old_value": "有效",
-      "new_value": "",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "ff8081819ff541ea01a08e366a737168",
-      "title": "濮阳市不可降解塑料制品管理条例",
-      "change_type": "removed",
-      "old_value": "有效",
-      "new_value": "",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "ff8081819ff54ab801a0807d179f1087",
-      "title": "商丘市市区饮用水水源保护条例",
-      "change_type": "removed",
-      "old_value": "有效",
-      "new_value": "",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "ff8081819ff541ea01a0807c52af1d28",
-      "title": "商丘市城市扬尘污染防治条例",
-      "change_type": "removed",
-      "old_value": "有效",
-      "new_value": "",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "ff8081819ff541ea01a0807d96381d52",
-      "title": "商丘市黄河故道湿地保护条例",
-      "change_type": "removed",
-      "old_value": "有效",
-      "new_value": "",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "ff8081819ff54ab801a08e32a10b6541",
-      "title": "濮阳市大气污染防治条例",
-      "change_type": "removed",
-      "old_value": "有效",
-      "new_value": "",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "ff8081819ff54a6401a08e33369a4e41",
-      "title": "濮阳市散煤污染防治条例",
-      "change_type": "removed",
-      "old_value": "有效",
-      "new_value": "",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "ff8081819ff54a6401a08086bb637365",
-      "title": "开封市城市饮用水水源保护条例",
-      "change_type": "removed",
-      "old_value": "有效",
-      "new_value": "",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "ff8081819ff541ea01a08087307b1df5",
-      "title": "开封市河湖保护管理条例",
-      "change_type": "removed",
-      "old_value": "有效",
-      "new_value": "",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "ff8081819ff541ea01a08087a4e71dfe",
-      "title": "开封市贾鲁河保护条例",
-      "change_type": "removed",
-      "old_value": "有效",
-      "new_value": "",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "ff8081819ff54ab801a08086231d110f",
-      "title": "开封市扬尘污染防治条例",
-      "change_type": "removed",
-      "old_value": "有效",
-      "new_value": "",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "ff8081819ff541ea01a080880aa91dff",
-      "title": "开封市城市市容和环境卫生管理条例",
-      "change_type": "removed",
-      "old_value": "有效",
-      "new_value": "",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "269142e5461948eca629e67a402656af",
-      "title": "成都市人民代表大会常务委员会关于修改《成都市水污染防治条例》等十五件地方性法规的决定",
-      "change_type": "removed",
-      "old_value": "",
-      "new_value": "",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "cbd70fde2617456abf4dc6e6702c9564",
-      "title": "眉山市人民代表大会常务委员会关于修改《眉山市集中式饮用水水源地保护条例》等三件地方性法规的决定",
-      "change_type": "removed",
-      "old_value": "",
-      "new_value": "",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "ff80808177e75f880178591762307b93",
-      "title": "西安历史文化名城保护条例",
-      "change_type": "removed",
-      "old_value": "已修改",
-      "new_value": "",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "ff80808177e75f880178686efec21903",
-      "title": "西安市环境噪声污染防治条例",
-      "change_type": "removed",
-      "old_value": "已修改",
-      "new_value": "",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "ff80808177e75f8801786871a9e61940",
-      "title": "西安市会展业促进条例",
-      "change_type": "removed",
-      "old_value": "已修改",
-      "new_value": "",
-      "detected_on": "2026-12-31"
-    },
-    {
-      "law_id": "ff808081736ba742017433e308207860",
-      "title": "大同市市政设施管理办法",
-      "change_type": "removed",
-      "old_value": "已废止",
-      "new_value": "",
-      "detected_on": "2026-12-31"
+      "detected_on": "2027-01-01"
     },
     {
       "law_id": "4028abcc612777930161287697f93483",
       "title": "河北省劳动和社会保障监察条例",
-      "change_type": "removed",
-      "old_value": "有效",
-      "new_value": "",
-      "detected_on": "2026-12-31"
+      "change_type": "restored",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2027-01-01"
     },
     {
       "law_id": "4028abcc61277793016128767d9e3468",
       "title": "河北省散居少数民族权益保障条例",
-      "change_type": "removed",
+      "change_type": "restored",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "4028abcc6127779301612859600118c1",
+      "title": "辽宁省地下水资源保护条例",
+      "change_type": "status",
+      "old_value": "已修改",
+      "new_value": "已废止",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "4028abcc612777930161285e7a511dad",
+      "title": "沈阳市档案管理条例",
+      "change_type": "status",
       "old_value": "有效",
-      "new_value": "",
-      "detected_on": "2026-12-31"
+      "new_value": "已废止",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "4028abcc61277793016127ceb7a80ea4",
+      "title": "安徽省科学技术协会条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "4028abcc612777930161285dea0b1d22",
+      "title": "江西省国防教育条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "4028abcc61277793016127fe77583f9f",
+      "title": "江西省民办教育促进条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已废止",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "4028abcc612777930161285b365e1a8e",
+      "title": "江西省实施《中华人民共和国煤炭法》办法",
+      "change_type": "status",
+      "old_value": "已修改",
+      "new_value": "已废止",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "4028abcc61277793016128689441273b",
+      "title": "江西省实施《中华人民共和国矿山安全法》办法",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已废止",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "4028abcc61277793016128238db065a9",
+      "title": "成都市未成年人安全保护条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已废止",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "4028abcc612777930161285e6cbc1d9d",
+      "title": "甘肃省矿产资源管理条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "2c90e5b96c128b4c016d716a504b2d9d",
+      "title": "新疆维吾尔自治区体育发展条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "4028abcc612777930161288789573ee9",
+      "title": "新疆维吾尔自治区语言文字工作条例",
+      "change_type": "status",
+      "old_value": "有效",
+      "new_value": "已修改",
+      "detected_on": "2027-01-01"
     },
     {
       "law_id": "2c90e5b96c128b4c016d6cd442752cbe",
       "title": "新疆维吾尔自治区扫除文盲条例",
+      "change_type": "restored",
+      "old_value": "",
+      "new_value": "已废止",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "0dce8c0ce7ef400caeaa4ce0d29d706a",
+      "title": "沧州市人民代表大会常务委员会关于修改《沧州市市容和环境卫生管理条例》等六部法规的决定",
       "change_type": "removed",
-      "old_value": "已废止",
+      "old_value": "",
       "new_value": "",
-      "detected_on": "2026-12-31"
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "4028abcc6127779301612810aa8b5110",
+      "title": "北京市体育设施管理条例",
+      "change_type": "removed",
+      "old_value": "已修改",
+      "new_value": "",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "ff8080816e6e4b91016e6e645b8500cd",
+      "title": "北京市实施《中华人民共和国城市居民委员会组织法》办法",
+      "change_type": "removed",
+      "old_value": "已修改",
+      "new_value": "",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "4028abcc612777930161280e94fb4ef5",
+      "title": "北京市技术市场条例",
+      "change_type": "removed",
+      "old_value": "已修改",
+      "new_value": "",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "4028abcc61277793016128495dde085a",
+      "title": "西安市机动车和非道路移动机械排气污染防治条例",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "4028abcc61277793016127c510b105e5",
+      "title": "陕西省实施《中华人民共和国统计法》办法",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "19843a1f5a4e161123e2d914e84ca009",
+      "title": "生态环境监测技术服务机构管理办法",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "尚未生效",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "264c407611cdd87ae36adfc4e8d39d3a",
+      "title": "排污单位自行监测管理办法",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "尚未生效",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "28aeb1c2c601f4fad8209e1ef030f676",
+      "title": "建设项目生态环境影响评价分类管理名录（2027年版）",
+      "change_type": "status",
+      "old_value": "尚未生效",
+      "new_value": "有效",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "e01ca7c3ea788dc2f5db5a347b7ba2a3",
+      "title": "运输机场专业工程建设质量和安全生产监督管理规定",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "1b7399c675ef93b4f9df81ebb95f13a6",
+      "title": "民用航空安全管理规定",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "3bec35bc47953a97b1e018896902a857",
+      "title": "民用航空器国籍登记规定",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "5f418fb3430d3ce0ecd07d400b9cf38b",
+      "title": "商业非运输运营人运行合格审定规则",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "9038f95a94283a36bd2f291f8b83f84c",
+      "title": "民用航空器驾驶员合格审定规则",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "f731253fe23911ba6f703cc7b91cfd30",
+      "title": "民用航空人员体检合格证管理规则",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "尚未生效",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "e48c2fe251a12e8c7486ec80bd7dbd65",
+      "title": "小型商业运输运营人运行合格审定规则",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "75cc6f1f79e3e537754f34fd7b5ed571",
+      "title": "民用航空产品和零部件合格审定规定",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "5d5cc81217e2563853bab203c3de331a",
+      "title": "铁路工程建设失信管理办法",
+      "change_type": "status",
+      "old_value": "尚未生效",
+      "new_value": "有效",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "5521a7a93c88592bd27dcc45688825a0",
+      "title": "民用航空安全管理规定",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "1b1548cd642fe70ede092f896af8c5a4",
+      "title": "民用航空产品和零部件合格审定规定",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "5d31b9e3ab0da101365eaf39c662ed99",
+      "title": "民用航空器国籍登记规定",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "8f45c439475d48992a9dbc03f77d470c",
+      "title": "民用航空器驾驶员学校合格审定规则",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "28cfa6461dff277fced310dbeed278d6",
+      "title": "小型商业运输和空中游览运营人运行合格审定规则",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "3a571de0769a1d04cfc88af7f19a83cf",
+      "title": "运输机场专业工程建设质量和安全生产监督管理规定",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "c223293b62c8c44542eb532b25549a6b",
+      "title": "民用航空器驾驶员合格审定规则",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "41e69fc28c05dd86c3fc52cae7379fca",
+      "title": "民用航空人员体检合格证管理规则",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "20a6f37d1c09101d83b21da70232e64c",
+      "title": "民用航空安全管理规定",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "438c0fbbab679a23f1d1081fa1f12556",
+      "title": "煤矿企业安全生产许可证实施办法",
+      "change_type": "status",
+      "old_value": "尚未生效",
+      "new_value": "有效",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "02ad9496a4ded0088427ae0d0d8063c7",
+      "title": "检验检测机构监督管理办法",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "尚未生效",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "338d16c4683be702a004d6306a1b7df5",
+      "title": "强制性产品认证机构和实验室管理办法",
+      "change_type": "added",
+      "old_value": "",
+      "new_value": "尚未生效",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "a7715b40f5dfdd751f1ba6c9c141bef4",
+      "title": "涉企收费违法行为处理办法",
+      "change_type": "status",
+      "old_value": "尚未生效",
+      "new_value": "有效",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "cc816352519d62ca29b8e0e5f546bb10",
+      "title": "市场监督管理行政处罚裁量规定",
+      "change_type": "status",
+      "old_value": "尚未生效",
+      "new_value": "有效",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "8e2775cbd74b368936580ef01cdc966a",
+      "title": "网络交易监督管理办法",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "94ab4047d6ea689f9c77c82ace9341c2",
+      "title": "计量标准考核办法",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2027-01-01"
     }
   ]
 }
