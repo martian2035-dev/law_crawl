@@ -1,7 +1,7 @@
 {
-  "snapshot_date": "2027-01-01",
+  "snapshot_date": "2027-01-02",
   "laws": 33134,
-  "listed": 33027,
+  "listed": 33016,
   "with_content": 28310,
   "unreadable": 4795,
   "by_source": {
@@ -14,174 +14,6 @@
     "samr": 256
   },
   "recent_changes": [
-    {
-      "law_id": "4028abcc61277793016127c5652f063b",
-      "title": "宁夏回族自治区人民代表大会代表建议、批评和意见办理工作条例",
-      "change_type": "status",
-      "old_value": "已修改",
-      "new_value": "已废止",
-      "detected_on": "2027-01-01"
-    },
-    {
-      "law_id": "4028abcc61277793016128106f9750ce",
-      "title": "北京市测绘条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已废止",
-      "detected_on": "2027-01-01"
-    },
-    {
-      "law_id": "4028abcc612777930161287697f93483",
-      "title": "河北省劳动和社会保障监察条例",
-      "change_type": "restored",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2027-01-01"
-    },
-    {
-      "law_id": "4028abcc61277793016128767d9e3468",
-      "title": "河北省散居少数民族权益保障条例",
-      "change_type": "restored",
-      "old_value": "",
-      "new_value": "有效",
-      "detected_on": "2027-01-01"
-    },
-    {
-      "law_id": "4028abcc6127779301612859600118c1",
-      "title": "辽宁省地下水资源保护条例",
-      "change_type": "status",
-      "old_value": "已修改",
-      "new_value": "已废止",
-      "detected_on": "2027-01-01"
-    },
-    {
-      "law_id": "4028abcc612777930161285e7a511dad",
-      "title": "沈阳市档案管理条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已废止",
-      "detected_on": "2027-01-01"
-    },
-    {
-      "law_id": "4028abcc61277793016127ceb7a80ea4",
-      "title": "安徽省科学技术协会条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2027-01-01"
-    },
-    {
-      "law_id": "4028abcc612777930161285dea0b1d22",
-      "title": "江西省国防教育条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2027-01-01"
-    },
-    {
-      "law_id": "4028abcc61277793016127fe77583f9f",
-      "title": "江西省民办教育促进条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已废止",
-      "detected_on": "2027-01-01"
-    },
-    {
-      "law_id": "4028abcc612777930161285b365e1a8e",
-      "title": "江西省实施《中华人民共和国煤炭法》办法",
-      "change_type": "status",
-      "old_value": "已修改",
-      "new_value": "已废止",
-      "detected_on": "2027-01-01"
-    },
-    {
-      "law_id": "4028abcc61277793016128689441273b",
-      "title": "江西省实施《中华人民共和国矿山安全法》办法",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已废止",
-      "detected_on": "2027-01-01"
-    },
-    {
-      "law_id": "4028abcc61277793016128238db065a9",
-      "title": "成都市未成年人安全保护条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已废止",
-      "detected_on": "2027-01-01"
-    },
-    {
-      "law_id": "4028abcc612777930161285e6cbc1d9d",
-      "title": "甘肃省矿产资源管理条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2027-01-01"
-    },
-    {
-      "law_id": "2c90e5b96c128b4c016d716a504b2d9d",
-      "title": "新疆维吾尔自治区体育发展条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2027-01-01"
-    },
-    {
-      "law_id": "4028abcc612777930161288789573ee9",
-      "title": "新疆维吾尔自治区语言文字工作条例",
-      "change_type": "status",
-      "old_value": "有效",
-      "new_value": "已修改",
-      "detected_on": "2027-01-01"
-    },
-    {
-      "law_id": "2c90e5b96c128b4c016d6cd442752cbe",
-      "title": "新疆维吾尔自治区扫除文盲条例",
-      "change_type": "restored",
-      "old_value": "",
-      "new_value": "已废止",
-      "detected_on": "2027-01-01"
-    },
-    {
-      "law_id": "0dce8c0ce7ef400caeaa4ce0d29d706a",
-      "title": "沧州市人民代表大会常务委员会关于修改《沧州市市容和环境卫生管理条例》等六部法规的决定",
-      "change_type": "removed",
-      "old_value": "",
-      "new_value": "",
-      "detected_on": "2027-01-01"
-    },
-    {
-      "law_id": "4028abcc6127779301612810aa8b5110",
-      "title": "北京市体育设施管理条例",
-      "change_type": "removed",
-      "old_value": "已修改",
-      "new_value": "",
-      "detected_on": "2027-01-01"
-    },
-    {
-      "law_id": "ff8080816e6e4b91016e6e645b8500cd",
-      "title": "北京市实施《中华人民共和国城市居民委员会组织法》办法",
-      "change_type": "removed",
-      "old_value": "已修改",
-      "new_value": "",
-      "detected_on": "2027-01-01"
-    },
-    {
-      "law_id": "4028abcc612777930161280e94fb4ef5",
-      "title": "北京市技术市场条例",
-      "change_type": "removed",
-      "old_value": "已修改",
-      "new_value": "",
-      "detected_on": "2027-01-01"
-    },
-    {
-      "law_id": "4028abcc61277793016128495dde085a",
-      "title": "西安市机动车和非道路移动机械排气污染防治条例",
-      "change_type": "removed",
-      "old_value": "有效",
-      "new_value": "",
-      "detected_on": "2027-01-01"
-    },
     {
       "law_id": "4028abcc61277793016127c510b105e5",
       "title": "陕西省实施《中华人民共和国统计法》办法",
@@ -413,6 +245,174 @@
       "old_value": "有效",
       "new_value": "",
       "detected_on": "2027-01-01"
+    },
+    {
+      "law_id": "4028abcc6127779301612810aa8b5110",
+      "title": "北京市体育设施管理条例",
+      "change_type": "restored",
+      "old_value": "",
+      "new_value": "已修改",
+      "detected_on": "2027-01-02"
+    },
+    {
+      "law_id": "ff8080816e6e4b91016e6e645b8500cd",
+      "title": "北京市实施《中华人民共和国城市居民委员会组织法》办法",
+      "change_type": "restored",
+      "old_value": "",
+      "new_value": "已修改",
+      "detected_on": "2027-01-02"
+    },
+    {
+      "law_id": "4028abcc612777930161280e94fb4ef5",
+      "title": "北京市技术市场条例",
+      "change_type": "restored",
+      "old_value": "",
+      "new_value": "已修改",
+      "detected_on": "2027-01-02"
+    },
+    {
+      "law_id": "4028abcc61277793016128495dde085a",
+      "title": "西安市机动车和非道路移动机械排气污染防治条例",
+      "change_type": "restored",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2027-01-02"
+    },
+    {
+      "law_id": "4028abcc61277793016127c510b105e5",
+      "title": "陕西省实施《中华人民共和国统计法》办法",
+      "change_type": "restored",
+      "old_value": "",
+      "new_value": "有效",
+      "detected_on": "2027-01-02"
+    },
+    {
+      "law_id": "ff808181a1cf065401a2107d03c80423",
+      "title": "云浮市排水与污水处理条例",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2027-01-02"
+    },
+    {
+      "law_id": "ff808181a1cf000801a2107a00bc381a",
+      "title": "云浮市畜禽养殖污染防治条例",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2027-01-02"
+    },
+    {
+      "law_id": "ff808181a1cf04ce01a2107fb38f0948",
+      "title": "云浮市生活垃圾分类管理条例",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2027-01-02"
+    },
+    {
+      "law_id": "ff808181a1cf04ce01a21082b0f80993",
+      "title": "云浮市石材生产加工污染防治条例",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2027-01-02"
+    },
+    {
+      "law_id": "ff8081819ff541ea01a032c903c81527",
+      "title": "宜昌市黄柏河流域保护条例",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2027-01-02"
+    },
+    {
+      "law_id": "ff808181a1cf065401a21087c8b604ef",
+      "title": "揭阳市生活垃圾管理条例",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2027-01-02"
+    },
+    {
+      "law_id": "ff8081819ff541ea01a0a4509ac96d3d",
+      "title": "浏阳河管理条例",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2027-01-02"
+    },
+    {
+      "law_id": "2c90e5bb6200722a0164882eac9002eb",
+      "title": "北京经济技术开发区条例",
+      "change_type": "removed",
+      "old_value": "已修改",
+      "new_value": "",
+      "detected_on": "2027-01-02"
+    },
+    {
+      "law_id": "4028abcc61277793016127f009362fd5",
+      "title": "北京市生活饮用水卫生监督管理条例",
+      "change_type": "removed",
+      "old_value": "已修改",
+      "new_value": "",
+      "detected_on": "2027-01-02"
+    },
+    {
+      "law_id": "4028abcc612777930161286efc9d2d2c",
+      "title": "北京市实施《中华人民共和国渔业法》办法",
+      "change_type": "removed",
+      "old_value": "已修改",
+      "new_value": "",
+      "detected_on": "2027-01-02"
+    },
+    {
+      "law_id": "4028abcc61277793016127e8f1352841",
+      "title": "陕西省公共信用信息条例",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2027-01-02"
+    },
+    {
+      "law_id": "4028abcc61277793016127e84a672787",
+      "title": "陕西省人民调解条例",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2027-01-02"
+    },
+    {
+      "law_id": "4e0092087668b24e21226d700774a53f",
+      "title": "船舶升挂国旗管理办法",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2027-01-02"
+    },
+    {
+      "law_id": "a4c18e951e299c5c8980d24b72dd500c",
+      "title": "中华人民共和国内河避碰规则（1991）",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2027-01-02"
+    },
+    {
+      "law_id": "a87597715ad174955c9c8f6fe62ab3b5",
+      "title": "中国籍小型船舶航行香港、澳门地区安全监督管理规定",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2027-01-02"
+    },
+    {
+      "law_id": "59c3d183a495601b4f67b4edd2fcf66a",
+      "title": "客渡轮专用信号标志管理规定",
+      "change_type": "removed",
+      "old_value": "有效",
+      "new_value": "",
+      "detected_on": "2027-01-02"
     }
   ]
 }
